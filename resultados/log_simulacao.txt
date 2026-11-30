@@ -1,0 +1,72 @@
+Caracteres ASCII          : 5760 bytes
+Bits simulados            : 46080 bits
+Mensagem                  : 'UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi...'
+----------------------------------------------------------------------------------------------------
+
+                              CENÁRIO: NRZ + BPSK (1.0 bit/s/Hz)
+SNR (dB)   | Erros    | BER          | Mensagem Recebida
+-----------------------------------------------------------------------------------------------------
+   0.0 dB  | 3681     | 7.988281e-02 | UnI?H^?S - ?edos??e?Knmp?Talores$?0?6/0?? ?nq,yRd0lu ?EX5e?Dfh
+   1.0 dB  | 2600     | 5.642361e-02 | ?FIQIJ_S ! ?e?as?de Co?putqdores "0?6, 2:`?l`?ise dm @EZ ? Wni
+   2.0 dB  | 1703     | 3.695747e-02 | UnI?HJOS - Redus |e CnMput!`ores 22r?/02: Ana?ism d% ?EP e efk
+   3.0 dB  | 954      | 2.070312e-02 | UNISINO?!- Redes de ComputYdoves 2226?02: QnaMise ?e BER e Efi
+   4.0 dB  | 556      | 1.206597e-02 | UNISINOS - Redes de Computad?res 0026/83: Analise de BER e!Efi
+   5.0 dB  | 263      | 5.707465e-03 | UNISINOS - Redes de!CompuTadores 2026/02:$Analise de BER?e Efi
+   6.0 dB  | 104      | 2.256944e-03 | UNIS?NOS - Redes de Computadores 202&/02: Analise?de BER e Efi
+   7.0 dB  | 37       | 8.029514e-04 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+   8.0 dB  | 5        | 1.085069e-04 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+   9.0 dB  | 3        | 6.510417e-05 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  10.0 dB  | 1        | 2.170139e-05 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  11.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  12.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+
+                              CENÁRIO: NRZ + QPSK (2.0 bit/s/Hz)
+SNR (dB)   | Erros    | BER          | Mensagem Recebida
+-----------------------------------------------------------------------------------------------------
+   0.0 dB  | 3677     | 7.979601e-02 | UN?w?N?C -&R? e{pde COMputado?dS r?27/?28?Alalos?`fe Ce?`e Efi
+   1.0 dB  | 2646     | 5.742187e-02 | ?NIQiNOS - Sgdew de?CG?P5t?foSes?206'?00: An?lyse eu"BDR e Dfi
+   2.0 dB  | 1695     | 3.678385e-02 | uNiSIN?S m!Red%s d% Co-putqdobes 2"?>/032(Alali3e de?BEV e Efi
+   3.0 dB  | 1007     | 2.185330e-02 | U?ISINGS - RedEs fe Comtutadorer 2026/02: Analise de"?ER e efi
+   4.0 dB  | 562      | 1.219618e-02 | U^ISINOS - Redes de Computadores 2026/ 2: Analise de BER"e Efi
+   5.0 dB  | 263      | 5.707465e-03 | UNISINOS - Redes du Co}putadores 2026/02: Analise dd BER(e Efi
+   6.0 dB  | 103      | 2.235243e-03 | UNISINOS?-$Redes de Computadores 2026/02: Analise de BER e Efi
+   7.0 dB  | 25       | 5.425347e-04 | UNISINOS - Redes de Compqtadores 2026/02: Analise de BER e Efi
+   8.0 dB  | 8        | 1.736111e-04 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+   9.0 dB  | 3        | 6.510417e-05 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  10.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  11.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  12.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+
+                              CENÁRIO: MANCHESTER + BPSK (0.5 bit/s/Hz)
+SNR (dB)   | Erros    | BER          | Mensagem Recebida
+-----------------------------------------------------------------------------------------------------
+   0.0 dB  | 3617     | 7.849392e-02 | UNI?InOs -aS?fe3?$e Co-0qpyf??es 0?r6?82: ada??st$eE(bMPae2Ef`
+   1.0 dB  | 2524     | 5.477431e-02 | UNASAnOs - ?edes @e$?nm`udddoses 20r6+02z$??a?isD`dE `ED e$Eni
+   2.0 dB  | 1775     | 3.851997e-02 | UN[SI?OS"m"?e&es te Compu<idove{ 2026/"6: Analis? d? BER e Efm
+   3.0 dB  | 1034     | 2.243924e-02 | UNISINOS - Re$es de Colpu?adores 2026o02: Analise de"BER e Efi
+   4.0 dB  | 570      | 1.236979e-02 | UNISINOS - Re?%s de GompuTadorew 20&6/02: Analise$`e BER0e Efi
+   5.0 dB  | 255      | 5.533854e-03 | UNISINOS , Redes de Computadores 2026/02: Analise de ?ER e Afi
+   6.0 dB  | 111      | 2.408854e-03 | UNISINOS - Redes de Computadores 2026/02: Analis? de BER e Efi
+   7.0 dB  | 32       | 6.944444e-04 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+   8.0 dB  | 9        | 1.953125e-04 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+   9.0 dB  | 1        | 2.170139e-05 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  10.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  11.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  12.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+
+                              CENÁRIO: MANCHESTER + QPSK (1.0 bit/s/Hz)
+SNR (dB)   | Erros    | BER          | Mensagem Recebida
+-----------------------------------------------------------------------------------------------------
+   0.0 dB  | 3674     | 7.973090e-02 | U?IR?^?? - ?e?Qs??e?kzmx?TadopGs ?0?6&02?!?n?lyse4?e BG?5E Dfi
+   1.0 dB  | 2617     | 5.679253e-02 | ?VI_YH_S %0?ed`c?be Cemputq$Ores?2??6/06:$Ana?ise do(F?V$g E'm
+   2.0 dB  | 1686     | 3.658854e-02 | UNI??NO? - Reduw 4e Computamor?s"202?/02: ?nA?ise dE BEV e(efm
+   3.0 dB  | 1039     | 2.254774e-02 | UNISINOS -0Re?es de Computidobes 2226/022`Qnalise de BER e Efi
+   4.0 dB  | 580      | 1.258681e-02 | UNISINOS - Redes de Computad?res 0026/02: Anamise de ?ER?e Efi
+   5.0 dB  | 274      | 5.946181e-03 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+   6.0 dB  | 110      | 2.387153e-03 | UNISINOS - Redes de Compupadores 20"6/02: Analise?de BER e Efi
+   7.0 dB  | 38       | 8.246528e-04 | UNISINOS - Redes de Com`utadores 2026/02: Analise de`BER e Efi
+   8.0 dB  | 7        | 1.519097e-04 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+   9.0 dB  | 3        | 6.510417e-05 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  10.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  11.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
+  12.0 dB  | 0        | 0.000000e+00 | UNISINOS - Redes de Computadores 2026/02: Analise de BER e Efi
